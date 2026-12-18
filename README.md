@@ -5,7 +5,9 @@ read-aloud. This repository only holds the Android app's install files. The sour
 
 ## Download
 
-**Latest version:** <https://github.com/takloong/duban-releases/releases/latest/download/duban.apk>
+**Fast download (recommended):** <https://pub-f449bdf699294394a5b72c7d95b3e9d4.r2.dev/duban.apk>
+
+**Latest version (GitHub, can be slow):** <https://github.com/takloong/duban-releases/releases/latest/download/duban.apk>
 
 Every version: <https://github.com/takloong/duban-releases/releases>
 
