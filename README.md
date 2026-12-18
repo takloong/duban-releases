@@ -18,8 +18,10 @@ download it. Up to 50 phones can be added.
 
 ## Install
 
-1. Open the download link above on your Android phone.
-2. Open the downloaded `duban.apk`. If Android asks, allow your browser to install apps.
+1. Open the download link above in **Chrome** on your Android phone. Don't use the Google app's
+   download viewer: it can make the install fail with "package appears to be invalid".
+2. When the download finishes, open the **Files** app, go to **Downloads** and tap `duban.apk`.
+   If Android asks, allow Files to install apps.
 3. Open 读伴 and sign in with your RafiSqui account. An account is needed to start the app.
 
 To update, download and open the latest `duban.apk` again. Your library stays in place.
